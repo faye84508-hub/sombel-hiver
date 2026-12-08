@@ -1,32 +1,43 @@
 # Sombel Hiver
 
-Site vitrine/catalogue pour une boutique de pulls et vêtements d'hiver, avec une identité visuelle axée sur l'élégance et le confort.
+Site vitrine et catalogue de présentation d'une boutique de pulls et de vêtements d'hiver.
 
-## Présentation
+## Objectif
 
-Le site présente une collection de pulls, une galerie d'images, des témoignages, une FAQ et une section de contact destinée aux demandes de commande.
+Présenter une collection de vêtements dans une interface web simple, visuelle et adaptée à la consultation d'un catalogue.
+
+## Fonctionnalités visibles
+
+- Présentation de la boutique et de sa collection.
+- Galerie de produits et visuels.
+- Témoignages et foire aux questions.
+- Section de contact et formulaire de demande.
+- Présentation des informations de paiement affichées sur le site.
 
 ## Technologies
 
 - HTML5
 - CSS3
 
-## Fonctionnalités visibles
+## Structure
 
-- Présentation de la collection
-- Galerie de produits
-- Témoignages et FAQ
-- Formulaire de contact/commande côté interface
-- Informations sur les moyens de paiement mentionnés dans la page
+- `INDEX.html` : page principale
+- `STYLE.css` : feuille de style
+- `images/` : ressources visuelles
 
-## Lancer le site
+## Lancement
 
-Ouvrir `INDEX.html` dans un navigateur. La feuille de style est chargée depuis `STYLE.css` et les visuels depuis le dossier `images/`.
+Cloner le dépôt puis ouvrir `INDEX.html` dans un navigateur. Aucun backend n'est requis pour afficher cette version statique.
 
-## Limites connues
+```bash
+git clone https://github.com/faye84508-hub/sombel-hiver.git
+cd sombel-hiver
+```
 
-Le formulaire HTML utilise actuellement `action="#"`. Il s'agit donc d'une interface de formulaire et non d'un système de commande connecté à un backend. Aucun paiement en ligne ne doit être considéré comme intégré sur la seule base de cette page.
+## Limites fonctionnelles
+
+Le formulaire HTML utilise actuellement `action="#"`. Il s'agit d'une interface de formulaire, pas d'un système de commande connecté à un serveur. Aucun traitement de commande ou paiement en ligne ne doit être considéré comme opérationnel sur la seule base du frontend.
 
 ## Auteur
 
-Thérèse Dibor Faye
+**Thérèse Dibor Faye** · [GitHub](https://github.com/faye84508-hub)
